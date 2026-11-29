@@ -1,0 +1,5 @@
+{"prefix":262144,"eligible":262135,"smooth_screen_pass":1,"radical_pass":1,"full_pass":1,"longest_screened_run_after_18":8,"first_screened":[9],"first_radical":[9],"first_full":[9]}
+{"prefix":1000000,"eligible":999991,"smooth_screen_pass":1,"radical_pass":1,"full_pass":1,"longest_screened_run_after_18":10,"first_screened":[9],"first_radical":[9],"first_full":[9]}
+{"prefix":10000000,"eligible":9999991,"smooth_screen_pass":1,"radical_pass":1,"full_pass":1,"longest_screened_run_after_18":13,"first_screened":[9],"first_radical":[9],"first_full":[9]}
+{"prefix":100000000,"eligible":99999991,"smooth_screen_pass":1,"radical_pass":1,"full_pass":1,"longest_screened_run_after_18":15,"first_screened":[9],"first_radical":[9],"first_full":[9]}
+{"prefix":1000000000,"eligible":999999991,"smooth_screen_pass":2,"radical_pass":1,"full_pass":1,"longest_screened_run_after_18":18,"first_screened":[9,623128679],"first_radical":[9],"first_full":[9]}

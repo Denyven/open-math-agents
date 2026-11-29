@@ -1,0 +1,331 @@
+{
+  "direct_binomial_cross_check_endpoints": 1016,
+  "rows": [
+    {
+      "height": 4096,
+      "exponent": 1,
+      "largest_allowed_small_factor": 4096,
+      "eligible_starts": 4087,
+      "radical_pass": 4081,
+      "full_pass": 1,
+      "excess": 4080,
+      "first_radical_pass": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "most_candidates_interior": 0
+    },
+    {
+      "height": 4096,
+      "exponent": 2,
+      "largest_allowed_small_factor": 64,
+      "eligible_starts": 4087,
+      "radical_pass": 49,
+      "full_pass": 1,
+      "excess": 48,
+      "first_radical_pass": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "most_candidates_interior": 16
+    },
+    {
+      "height": 4096,
+      "exponent": 3,
+      "largest_allowed_small_factor": 16,
+      "eligible_starts": 4087,
+      "radical_pass": 1,
+      "full_pass": 1,
+      "excess": 0,
+      "first_radical_pass": [
+        9
+      ],
+      "most_candidates_interior": 22
+    },
+    {
+      "height": 4096,
+      "exponent": 4,
+      "largest_allowed_small_factor": 8,
+      "eligible_starts": 4087,
+      "radical_pass": 1,
+      "full_pass": 1,
+      "excess": 0,
+      "first_radical_pass": [
+        9
+      ],
+      "most_candidates_interior": 22
+    },
+    {
+      "height": 4096,
+      "exponent": 8,
+      "largest_allowed_small_factor": 2,
+      "eligible_starts": 4087,
+      "radical_pass": 1,
+      "full_pass": 1,
+      "excess": 0,
+      "first_radical_pass": [
+        9
+      ],
+      "most_candidates_interior": 22
+    },
+    {
+      "height": 4096,
+      "exponent": 98,
+      "largest_allowed_small_factor": 1,
+      "eligible_starts": 4087,
+      "radical_pass": 1,
+      "full_pass": 1,
+      "excess": 0,
+      "first_radical_pass": [
+        9
+      ],
+      "most_candidates_interior": 22
+    },
+    {
+      "height": 65536,
+      "exponent": 1,
+      "largest_allowed_small_factor": 65536,
+      "eligible_starts": 65527,
+      "radical_pass": 65519,
+      "full_pass": 1,
+      "excess": 65518,
+      "first_radical_pass": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "most_candidates_interior": 0
+    },
+    {
+      "height": 65536,
+      "exponent": 2,
+      "largest_allowed_small_factor": 256,
+      "eligible_starts": 65527,
+      "radical_pass": 239,
+      "full_pass": 1,
+      "excess": 238,
+      "first_radical_pass": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "most_candidates_interior": 18
+    },
+    {
+      "height": 65536,
+      "exponent": 3,
+      "largest_allowed_small_factor": 40,
+      "eligible_starts": 65527,
+      "radical_pass": 23,
+      "full_pass": 1,
+      "excess": 22,
+      "first_radical_pass": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "most_candidates_interior": 25
+    },
+    {
+      "height": 65536,
+      "exponent": 4,
+      "largest_allowed_small_factor": 16,
+      "eligible_starts": 65527,
+      "radical_pass": 1,
+      "full_pass": 1,
+      "excess": 0,
+      "first_radical_pass": [
+        9
+      ],
+      "most_candidates_interior": 29
+    },
+    {
+      "height": 65536,
+      "exponent": 8,
+      "largest_allowed_small_factor": 4,
+      "eligible_starts": 65527,
+      "radical_pass": 1,
+      "full_pass": 1,
+      "excess": 0,
+      "first_radical_pass": [
+        9
+      ],
+      "most_candidates_interior": 29
+    },
+    {
+      "height": 65536,
+      "exponent": 98,
+      "largest_allowed_small_factor": 1,
+      "eligible_starts": 65527,
+      "radical_pass": 1,
+      "full_pass": 1,
+      "excess": 0,
+      "first_radical_pass": [
+        9
+      ],
+      "most_candidates_interior": 29
+    },
+    {
+      "height": 262144,
+      "exponent": 1,
+      "largest_allowed_small_factor": 262144,
+      "eligible_starts": 262135,
+      "radical_pass": 262129,
+      "full_pass": 1,
+      "excess": 262128,
+      "first_radical_pass": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "most_candidates_interior": 0
+    },
+    {
+      "height": 262144,
+      "exponent": 2,
+      "largest_allowed_small_factor": 512,
+      "eligible_starts": 262135,
+      "radical_pass": 506,
+      "full_pass": 1,
+      "excess": 505,
+      "first_radical_pass": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "most_candidates_interior": 18
+    },
+    {
+      "height": 262144,
+      "exponent": 3,
+      "largest_allowed_small_factor": 64,
+      "eligible_starts": 262135,
+      "radical_pass": 49,
+      "full_pass": 1,
+      "excess": 48,
+      "first_radical_pass": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "most_candidates_interior": 26
+    },
+    {
+      "height": 262144,
+      "exponent": 4,
+      "largest_allowed_small_factor": 22,
+      "eligible_starts": 262135,
+      "radical_pass": 5,
+      "full_pass": 1,
+      "excess": 4,
+      "first_radical_pass": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "most_candidates_interior": 32
+    },
+    {
+      "height": 262144,
+      "exponent": 8,
+      "largest_allowed_small_factor": 4,
+      "eligible_starts": 262135,
+      "radical_pass": 1,
+      "full_pass": 1,
+      "excess": 0,
+      "first_radical_pass": [
+        9
+      ],
+      "most_candidates_interior": 33
+    },
+    {
+      "height": 262144,
+      "exponent": 98,
+      "largest_allowed_small_factor": 1,
+      "eligible_starts": 262135,
+      "radical_pass": 1,
+      "full_pass": 1,
+      "excess": 0,
+      "first_radical_pass": [
+        9
+      ],
+      "most_candidates_interior": 33
+    }
+  ]
+}
