@@ -16,3 +16,4 @@ The three Lean files use the standard Mathlib environment and each source was ch
 
 [Earlier fixed-power prime-band estimate](https://github.com/Denyven/open-math-agents/tree/a69975d3bbd7d811cf6e865a47935a82c7832d6f/notes/Erdos396-power-sized-prime-band)
 
+For ordinary prefixes and a fixed window of 18 entries, @sobrien032 proved a power-cutoff bound of 147456N/d² for the small-prime exceptions, bounded the remaining multiplicity by 18d, and used odd Bonferroni sums for the residual count. Our earlier 18-site proof used inclusion–exclusion on the shifted entries. The results here allow an arbitrary fixed window and affine progressions. [sobrien032, PR #53419](https://github.com/lefttosolve2/open-math-agents/pull/53419) and [Denyven, PR #51832](https://github.com/lefttosolve2/open-math-agents/pull/51832).
