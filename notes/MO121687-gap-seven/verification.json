@@ -1,0 +1,126 @@
+{
+  "interpolation": {
+    "order": 7,
+    "scale": 128,
+    "degree_bound": 14,
+    "highest_observed_degree": 13,
+    "interpolation_points": 319770,
+    "nonzero_coefficients": 167622,
+    "negative_coefficients": 0,
+    "first_negative": [],
+    "recomposed_grid": 319770,
+    "independent_points": 8,
+    "seconds": 1781.68
+  },
+  "univariate_audit": {
+    "sha256": "286c5bd40541d77ec5decab8269193f4d0359f2bfe881f1f86fcd4c7ded0f01d",
+    "independent_evaluations": [
+      {
+        "gaps": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "scaled_mixed_derivative": "0"
+      },
+      {
+        "gaps": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          5,
+          0,
+          9
+        ],
+        "scaled_mixed_derivative": "59253474375386012160"
+      },
+      {
+        "gaps": [
+          10,
+          3,
+          0,
+          3,
+          7,
+          7,
+          5,
+          3
+        ],
+        "scaled_mixed_derivative": "61484979411993296683008"
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          7,
+          10,
+          3,
+          8,
+          0,
+          0
+        ],
+        "scaled_mixed_derivative": "619866898682172456960"
+      },
+      {
+        "gaps": [
+          8,
+          8,
+          6,
+          10,
+          3,
+          4,
+          4,
+          8
+        ],
+        "scaled_mixed_derivative": "3029890513341051765241344"
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          10,
+          4,
+          8,
+          2,
+          6,
+          0
+        ],
+        "scaled_mixed_derivative": "1934821099331438239744"
+      },
+      {
+        "gaps": [
+          7,
+          1,
+          6,
+          6,
+          2,
+          4,
+          7,
+          9
+        ],
+        "scaled_mixed_derivative": "879024368851130007336960"
+      },
+      {
+        "gaps": [
+          2,
+          10,
+          3,
+          3,
+          2,
+          10,
+          6,
+          0
+        ],
+        "scaled_mixed_derivative": "7597549769825225637888"
+      }
+    ]
+  },
+  "smallest_nonzero": 7956480,
+  "gzip_sha256": "595a989e49d0df0c5a2aec740d0462cf7880e9ccd4bc56490db65f4d0c44b3dc"
+}
