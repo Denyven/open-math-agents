@@ -1,0 +1,194 @@
+[
+  {
+    "length": 2,
+    "starts": 20000,
+    "period": 12,
+    "scale": 240000,
+    "simple_prime_tests": 75883,
+    "all_simple_tests_pass": 207,
+    "starts_failing_a_one_digit_cofactor": 18933,
+    "tests_above_cube_root_of_double_endpoint": 45385,
+    "starts_failing_above_cube_root_of_double_endpoint": 19716,
+    "shortened": [
+      {
+        "d": 2,
+        "passing": 1625,
+        "tests": 29085,
+        "maximum_tests_per_start": 2,
+        "proved_maximum_per_start": 2
+      },
+      {
+        "d": 3,
+        "passing": 347,
+        "tests": 44174,
+        "maximum_tests_per_start": 4,
+        "proved_maximum_per_start": 4
+      },
+      {
+        "d": 4,
+        "passing": 237,
+        "tests": 54227,
+        "maximum_tests_per_start": 6,
+        "proved_maximum_per_start": 6
+      },
+      {
+        "d": 5,
+        "passing": 215,
+        "tests": 61277,
+        "maximum_tests_per_start": 6,
+        "proved_maximum_per_start": 8
+      },
+      {
+        "d": 8,
+        "passing": 207,
+        "tests": 75883,
+        "maximum_tests_per_start": 8,
+        "proved_maximum_per_start": 14
+      }
+    ]
+  },
+  {
+    "length": 3,
+    "starts": 20000,
+    "period": 180,
+    "scale": 3600000,
+    "simple_prime_tests": 116185,
+    "all_simple_tests_pass": 15,
+    "starts_failing_a_one_digit_cofactor": 19743,
+    "tests_above_cube_root_of_double_endpoint": 68882,
+    "starts_failing_above_cube_root_of_double_endpoint": 19965,
+    "shortened": [
+      {
+        "d": 2,
+        "passing": 463,
+        "tests": 44080,
+        "maximum_tests_per_start": 3,
+        "proved_maximum_per_start": 3
+      },
+      {
+        "d": 3,
+        "passing": 41,
+        "tests": 67600,
+        "maximum_tests_per_start": 6,
+        "proved_maximum_per_start": 6
+      },
+      {
+        "d": 4,
+        "passing": 20,
+        "tests": 82572,
+        "maximum_tests_per_start": 8,
+        "proved_maximum_per_start": 9
+      },
+      {
+        "d": 5,
+        "passing": 17,
+        "tests": 93307,
+        "maximum_tests_per_start": 9,
+        "proved_maximum_per_start": 12
+      },
+      {
+        "d": 8,
+        "passing": 15,
+        "tests": 116185,
+        "maximum_tests_per_start": 11,
+        "proved_maximum_per_start": 21
+      }
+    ]
+  },
+  {
+    "length": 4,
+    "starts": 20000,
+    "period": 2520,
+    "scale": 50400000,
+    "simple_prime_tests": 158163,
+    "all_simple_tests_pass": 0,
+    "starts_failing_a_one_digit_cofactor": 19940,
+    "tests_above_cube_root_of_double_endpoint": 92408,
+    "starts_failing_above_cube_root_of_double_endpoint": 20000,
+    "shortened": [
+      {
+        "d": 2,
+        "passing": 120,
+        "tests": 59006,
+        "maximum_tests_per_start": 4,
+        "proved_maximum_per_start": 4
+      },
+      {
+        "d": 3,
+        "passing": 1,
+        "tests": 91010,
+        "maximum_tests_per_start": 8,
+        "proved_maximum_per_start": 8
+      },
+      {
+        "d": 4,
+        "passing": 0,
+        "tests": 112046,
+        "maximum_tests_per_start": 10,
+        "proved_maximum_per_start": 12
+      },
+      {
+        "d": 5,
+        "passing": 0,
+        "tests": 128966,
+        "maximum_tests_per_start": 12,
+        "proved_maximum_per_start": 16
+      },
+      {
+        "d": 8,
+        "passing": 0,
+        "tests": 158163,
+        "maximum_tests_per_start": 14,
+        "proved_maximum_per_start": 28
+      }
+    ]
+  },
+  {
+    "length": 5,
+    "starts": 20000,
+    "period": 12600,
+    "scale": 252000000,
+    "simple_prime_tests": 205083,
+    "all_simple_tests_pass": 1,
+    "starts_failing_a_one_digit_cofactor": 19983,
+    "tests_above_cube_root_of_double_endpoint": 114301,
+    "starts_failing_above_cube_root_of_double_endpoint": 19999,
+    "shortened": [
+      {
+        "d": 2,
+        "passing": 43,
+        "tests": 72575,
+        "maximum_tests_per_start": 5,
+        "proved_maximum_per_start": 5
+      },
+      {
+        "d": 3,
+        "passing": 1,
+        "tests": 112567,
+        "maximum_tests_per_start": 10,
+        "proved_maximum_per_start": 10
+      },
+      {
+        "d": 4,
+        "passing": 1,
+        "tests": 140657,
+        "maximum_tests_per_start": 12,
+        "proved_maximum_per_start": 15
+      },
+      {
+        "d": 5,
+        "passing": 1,
+        "tests": 159225,
+        "maximum_tests_per_start": 14,
+        "proved_maximum_per_start": 20
+      },
+      {
+        "d": 8,
+        "passing": 1,
+        "tests": 196818,
+        "maximum_tests_per_start": 16,
+        "proved_maximum_per_start": 35
+      }
+    ]
+  }
+]
